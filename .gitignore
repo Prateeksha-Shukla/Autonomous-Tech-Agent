@@ -1,0 +1,15 @@
+# Python
+venv/
+*/venv/
+rag_project/venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Env
+.env
+
+# Data
+rag_project/data/
