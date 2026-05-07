@@ -76,7 +76,7 @@ RAG (FAISS)   Agent (Research)
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/Autonomous-Tech-Agent.git
+git clone hhttps://github.com/Prateeksha-Shukla/Autonomous-Tech-Agent.git
 cd Autonomous-Tech-Agent
 ```
 
